@@ -2,8 +2,8 @@
 import React from 'react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer, Tooltip, Cell } from 'recharts';
 import { format, subMonths, startOfMonth, endOfMonth } from 'date-fns';
-import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
-import { Skeleton } from '@/components/ui/skeleton';
+import { Card, CardHeader, CardTitle, CardContent } from '../ui/card';
+import { Skeleton } from '../ui/skeleton';
 
 export default function MonthlyComparisonChart({ expenses, selectedMonth, isLoading }) {
   const generateMonthlyData = () => {

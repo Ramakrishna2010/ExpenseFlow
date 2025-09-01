@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { format } from "date-fns";
 import { ArrowUpRight, CreditCard, Banknote } from "lucide-react";
-import { Skeleton } from "@/components/ui/skeleton";
+import { Skeleton } from "../ui/skeleton";
 
 export default function RecentExpenses({ expenses, categories, isLoading }) {
   const getCategoryById = (categoryId) => {

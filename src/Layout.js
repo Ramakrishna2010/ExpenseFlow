@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { createPageUrl } from "@/utils";
+import { createPageUrl } from "./utils";
 import { 
   LayoutDashboard, 
   Plus, 
@@ -12,7 +12,7 @@ import {
   LogOut,
   User
 } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Button } from "./Components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 import { useAuth } from "./contexts/AuthContext";
 

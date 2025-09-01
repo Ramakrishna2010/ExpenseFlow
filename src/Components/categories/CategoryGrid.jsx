@@ -6,8 +6,8 @@ import {
   Coffee, Home, Smartphone, Music, Gamepad2, Dumbbell, Shirt,
   Fuel, Stethoscope, GraduationCap, Briefcase, Gift
 } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Skeleton } from '@/components/ui/skeleton';
+import { Button } from '../ui/button';
+import { Skeleton } from '../ui/skeleton';
 
 const icons = {
   utensils: Utensils, car: Car, 'shopping-bag': ShoppingBag, film: Film, zap: Zap, heart: Heart, plane: Plane, book: Book,

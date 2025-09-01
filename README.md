@@ -60,18 +60,23 @@ The application will open at `http://localhost:3000`
 
 ```
 expenseflow/
-├── Components/          # Reusable UI components
-│   ├── ui/             # Base UI components (Button, Input, etc.)
-│   ├── dashboard/      # Dashboard-specific components
-│   ├── analytics/      # Analytics components
-│   ├── categories/     # Category management components
-│   └── expenses/       # Expense-related components
-├── Pages/              # Main page components
-├── Entities/           # Data models and schemas
-├── utils.js            # Utility functions
-├── Layout.js           # Main layout component
-├── App.jsx             # Main application component
-└── index.js            # Application entry point
+├── src/                # Source code directory
+│   ├── Components/     # Reusable UI components
+│   │   ├── ui/        # Base UI components (Button, Input, etc.)
+│   │   ├── dashboard/ # Dashboard-specific components
+│   │   ├── analytics/ # Analytics components
+│   │   ├── categories/# Category management components
+│   │   └── expenses/  # Expense-related components
+│   ├── Pages/         # Main page components
+│   ├── contexts/      # React contexts (Auth, etc.)
+│   ├── api/           # API client configurations
+│   ├── database/      # Database schemas and migrations
+│   ├── utils.js       # Utility functions
+│   ├── Layout.js      # Main layout component
+│   ├── App.jsx        # Main application component
+│   └── index.js       # Application entry point
+├── public/            # Static assets
+└── package.json       # Project dependencies and scripts
 ```
 
 ## Usage

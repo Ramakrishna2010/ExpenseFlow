@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from "react";
-import { base44 } from "@/api/base44Client";
+import { base44 } from "../api/base44Client";
 import { motion } from "framer-motion";
 import { ArrowLeft, Save } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import { createPageUrl } from "@/utils";
+import { createPageUrl } from "../utils";
 
-import ExpenseForm from "../components/expenses/ExpenseForm";
-import QuickActions from "../components/expenses/QuickActions";
+import ExpenseForm from "../Components/expenses/ExpenseForm";
+import QuickActions from "../Components/expenses/QuickActions";
 
 export default function AddExpense() {
   const navigate = useNavigate();

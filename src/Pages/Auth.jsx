@@ -2,8 +2,8 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Wallet } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
-import LoginForm from '../components/auth/LoginForm';
-import SignupForm from '../components/auth/SignupForm';
+import LoginForm from '../Components/auth/LoginForm';
+import SignupForm from '../Components/auth/SignupForm';
 
 export default function Auth() {
   const [isLogin, setIsLogin] = useState(true);

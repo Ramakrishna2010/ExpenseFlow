@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { base44 } from "@/api/base44Client";
+import { base44 } from "../api/base44Client";
 import { format, startOfMonth, endOfMonth, subMonths } from "date-fns";
 import { motion } from "framer-motion";
 import { 
@@ -13,12 +13,12 @@ import {
   Plus
 } from "lucide-react";
 import { Link } from "react-router-dom";
-import { createPageUrl } from "@/utils";
+import { createPageUrl } from "../utils";
 
-import StatsCard from "../components/dashboard/StatsCard";
-import RecentExpenses from "../components/dashboard/RecentExpenses";
-import MonthlyChart from "../components/dashboard/MonthlyChart";
-import CategoryBreakdown from "../components/dashboard/CategoryBreakdown";
+import StatsCard from "../Components/dashboard/StatsCard";
+import RecentExpenses from "../Components/dashboard/RecentExpenses";
+import MonthlyChart from "../Components/dashboard/MonthlyChart";
+import CategoryBreakdown from "../Components/dashboard/CategoryBreakdown";
 
 export default function Dashboard() {
   const [expenses, setExpenses] = useState([]);

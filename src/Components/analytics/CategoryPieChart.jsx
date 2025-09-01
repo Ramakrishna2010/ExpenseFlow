@@ -1,8 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
-import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
-import { Skeleton } from '@/components/ui/skeleton';
+import { Card, CardHeader, CardTitle, CardContent } from '../ui/card';
+import { Skeleton } from '../ui/skeleton';
 
 const COLORS = [
   '#3b82f6', '#10b981', '#8b5cf6', '#f59e0b', 

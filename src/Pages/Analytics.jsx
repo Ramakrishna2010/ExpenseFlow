@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from "react";
-import { base44 } from "@/api/base44Client";
+import { base44 } from "../api/base44Client";
 import { format, subMonths, startOfMonth, endOfMonth } from "date-fns";
 import { motion } from "framer-motion";
 import { Calendar, TrendingUp, Filter } from "lucide-react";
 
-import MonthSelector from "../components/analytics/MonthSelector";
-import CategoryPieChart from "../components/analytics/CategoryPieChart";
-import MonthlyComparisonChart from "../components/analytics/MonthlyComparisonChart";
-import PaymentMethodChart from "../components/analytics/PaymentMethodChart";
-import ExpenseInsights from "../components/analytics/ExpenseInsights";
+import MonthSelector from "../Components/analytics/MonthSelector";
+import CategoryPieChart from "../Components/analytics/CategoryPieChart";
+import MonthlyComparisonChart from "../Components/analytics/MonthlyComparisonChart";
+import PaymentMethodChart from "../Components/analytics/PaymentMethodChart";
+import ExpenseInsights from "../Components/analytics/ExpenseInsights";
 
 export default function Analytics() {
   const [expenses, setExpenses] = useState([]);
@@ -87,4 +87,21 @@ export default function Analytics() {
         <PaymentMethodChart 
           expenses={filteredExpenses}
           isLoading={isLoading}
- 
+        />
+      </div>
+
+      {/* Additional Charts */}
+      <div className="grid lg:grid-cols-2 gap-6">
+        <MonthlyComparisonChart 
+          expenses={expenses}
+          selectedMonth={selectedMonth}
+          isLoading={isLoading}
+        />
+        <ExpenseInsights 
+          expenses={filteredExpenses}
+          categories={categories}
+        />
+      </div>
+    </div>
+  );
+}

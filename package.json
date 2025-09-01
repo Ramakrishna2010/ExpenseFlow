@@ -2,7 +2,7 @@
   "name": "expenseflow",
   "version": "1.0.0",
   "description": "Smart expense tracking application",
-  "main": "index.js",
+  "main": "src/index.js",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",

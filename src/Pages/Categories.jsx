@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from "react";
-import { base44 } from "@/api/base44Client";
+import { base44 } from "../api/base44Client";
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus, Edit3, Trash2 } from "lucide-react";
 
-import CategoryGrid from "../components/categories/CategoryGrid";
-import CategoryForm from "../components/categories/CategoryForm";
-import DefaultCategories from "../components/categories/DefaultCategories";
+import CategoryGrid from "../Components/categories/CategoryGrid";
+import CategoryForm from "../Components/categories/CategoryForm";
+import DefaultCategories from "../Components/categories/DefaultCategories";
 
 export default function Categories() {
   const [categories, setCategories] = useState([]);
